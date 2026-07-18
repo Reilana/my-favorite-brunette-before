@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 36" width="178" height="36">
+  <!-- Magnifying glass -->
+  <circle cx="14" cy="14" r="10" fill="none" stroke="rgba(255,255,255,0.88)" stroke-width="1.8"/>
+  <line x1="21.5" y1="21.5" x2="29.5" y2="29.5" stroke="rgba(255,255,255,0.88)" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Vertical rule -->
+  <line x1="42" y1="6" x2="42" y2="30" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+
+  <!-- MY FAVORITE -->
+  <text x="52" y="16"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="8.5"
+        letter-spacing="3.5"
+        fill="rgba(255,255,255,0.38)">MY FAVORITE</text>
+
+  <!-- BRUNETTE -->
+  <text x="52" y="30"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="15"
+        letter-spacing="1.5"
+        fill="rgba(255,255,255,0.88)"
+        font-weight="bold">BRUNETTE</text>
+</svg>
